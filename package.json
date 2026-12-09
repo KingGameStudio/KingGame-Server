@@ -1,0 +1,11 @@
+{
+  "name": "kinggame-server",
+  "version": "1.0.0",
+  "description": "Backend API for KingGame (Godot 4 Action RPG 2D)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {}
+}
