@@ -9,8 +9,8 @@ app.use(express.json({ limit: "1mb" }));
 
 initDatabase()
   .then(() => {
-    app.listen(PORT, () =>
-      console.log(`KingGame-Server running at http://localhost:${PORT}`),
+    app.listen(PORT, "0.0.0.0", () =>
+      console.log(`KingGame-Server running on port ${PORT}`),
     );
   })
   .catch((err) => {
