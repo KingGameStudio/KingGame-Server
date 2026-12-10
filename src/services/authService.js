@@ -18,7 +18,7 @@ async function register(username, password) {
     throw { status: 400, message: "Ten tai khoan da ton tai" };
   }
 
-  const hash = await bcrypt.hash(password, 10);
+  const hash = await bcrypt.hash(password, 8);
   const user = await userModel.createUser(clearUser, hash);
   const token = jwt.sign({ id: user.id, username: user.username }, JWT_SECRET, {
     expiresIn: "7d",
